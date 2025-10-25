@@ -1,0 +1,194 @@
+NICHOLLS STATE UNIVERSITY
+Request for HSIRB Exemption
+
+      Name(s) of Principal Investigator(s): Kaitlin Gravois, Adrien Maught, Chris Castille  Phone:  985-449-7015 (Castille)
+ 
+Other Investigators: Ann-Marie Castille
+
+Faculty Sponsor (If Student Research): NA Phone: NA
+
+2.	College: Al Danos College of Business Administration Department: Management and Marketing, Computer Information Systems Phone: HYPERLINK "https://www.google.com/search?client=safari&rls=en&q=nicholls+college+of+business+administration&ie=UTF-8&oe=UTF-8"(985) 448-4171
+
+      Title of Project or Proposal: The dark side of goal setting: A replication and extension
+
+4.	Description of Project or Proposal (attach additional information as needed):
+
+Briefly describe the population of human subjects involved (e.g., University students, community members, athletes, homemakers, school children, etc.) You MUST indicate if this participation is VOLUNTARY or NOT. Subjects must be 18 or older for HSIRB Exemption.
+
+The population for this study is university/college students and, potentially, working professionals. Participation is voluntary.
+
+Briefly describe your research procedures and techniques of data collection (e.g., interview, questionnaire, test administration, observation of public behavior, etc.).  You MUST include a printed copy of any data collection instrument(s) as well as active link(s) if online or electronic data collection methods are being utilized.
+
+All materials are available in the attached appendix. A highly detailed description of our procedure is available therein as well. We will briefly summarize key elements of our procedure here. 
+
+After reading and consenting to undergo study, participants will complete a brief personality test using an online survey administered through Qualtrics. In this survey, they will indicate their availability for participating in a study examining the effects of goal setting characteristics on task performance. Shortly after completing the survey, the participants will be contacted as given a time to show up to participate in this study. When they arrive, they will be seated in a room with roughly 20 other students included in the study and given the materials, which include anagram tasks. After a brief orientation to the task, the students will be given privacy to complete the anagram task. 
+
+Students will be compensated for their work in one of the following manners. As our study is a replication of prior study (Schweitzer, Ordonez, & Douma, 2004), there are three conditions in this study: a ‘do your best’ condition, a ‘mere goal’ condition, and a ‘reward goal’ condition.  If assigned to the ‘do your best’ condition and ‘mere goal’ condition, participants will be paid $15 at the beginning of the study. If assigned to the ‘reward goal’ condition, participants will be informed that they will be allowed to pay themselves $3 for each anagram task they complete where they meet an assigned stretch goal (e.g., 9 valid words created). After participants are given time to complete the assigned tasks and check their work, they will be given the opportunity to deposit their materials into two boxes. One box is for their performance sheets and another is for their answer sheets and envelopes of cash (if assigned to the reward goal condition). 
+                 
+
+
+c.	Briefly describe the objectives of your research (e.g., what hypotheses you are testing.)
+              
+ Replication of Previous Findings: The study aims to replicate the findings from a foundational experiment by Schweitzer et al. (2004), which suggested that while goal setting can significantly enhance performance, it can also lead to unethical behaviors as some individuals might engage in unethical actions to meet set goals. 
+
+Extension with New Variables: This study intends to extend the previous findings by examining if the propensity to engage in unethical behavior when goals are set can be predicted using a personality test for Machiavellianism. This aspect seeks to understand whether individuals with Machiavellian traits are more likely to engage in unethical behaviors under goal-setting conditions.
+
+Hypotheses are below: 
+ People with specific, unmet goals will be more likely to overstate their performance than people without specific goals (such as people attempting to “do their best”). 
+ People with unmet reward goals will be more likely to overstate their performance than people with unmet mere goals.
+ People who fail to reach their goals by a small margin will be more likely to falsely claim to have reached their goals than people who fail to reach their goals by a large margin. 
+ Machiavellianism will positively predict unethical behavior emerging across the laboratory conditions. 
+               
+
+5.	a	How will you recruit subjects?  YOU MUST submit VERBATIM COPIES of all letters, emails, notices, advertisements, etc. and/or all oral presentations to be used to recruit subjects/ participation in the research project (e.g. scripts of direct person-to-person solicitation, telephone solicitation, newspaper solicitation, letters of solicitation, email solicitation, notices of solicitation posted to Facebook or Moodle, etc.).
+
+
+
+b.	List all criteria for including subjects.
+            
+                 
+           
+
+c.	List all criteria for excluding subjects.
+                             
+
+
+6.	Describe subject benefits and costs:
+
+a.	Indicate what, if any, benefits may accrue to each of the following:  (Payment to research subjects for participation in studies is considered a benefit.)
+
+1)	The human subjects involved:
+                                         
+
+2)	Individuals who are not subjects, but who may have similar problems:
+                                         
+
+3)	Society in general:
+                                         
+
+b.	State type, amount, method of disbursement, schedule of payment to be offered, and the effect of withdrawal from participation in the study, if any:
+                             
+
+c.	Estimated costs to each subject due only to the research participation:
+
+1)	Time (i.e., total time commitment for the duration of the project)
+                                         
+
+2)	Money
+                                         
+
+3)	Is repeated testing required?  Explain:      
+
+
+7.	BASIS OF REQUEST FOR EXEMPTION - One of the following (A-E) must be checked.
+
+      _____ A.	The research will be conducted only in established or commonly accepted educational settings (like classrooms) AND it involves normal educational practices such as research on regular and special educational instructional strategies, or research on the effectiveness of, or the comparison among, instructional techniques, curricula or classroom management methods.
+
+      _____ B.	It will be conducted using only questionnaire or interview survey methods AND the subjects are elected or appointed public officials or candidates for public office.
+
+      _____ C.	It is limited to the collection and study of existing data, documents, records, pathological or diagnostic specimens which are available to the public.
+
+
+(Request options for exemption continued on next page)
+    
+  _____ D.	It is limited to the collection and study of data obtained using only the following techniques AND the data or information obtained will be recorded in such a manner that subjects cannot be identified, directly or indirectly, through identifiers linked with the subjects:
+
+Check the applicable technique(s):
+
+_____ 1. The data will be obtained through the use of educational tests (cognitive, diagnostic, aptitude, achievement, etc.), or
+
+_____ 2. Data will be obtained by observing the public behavior of subjects, or
+
+_____ 3. Data will be obtained using survey or interview procedures, or
+
+_____ 4.Data will be obtained from existing documents, records, pathological or diagnostic specimens.
+
+      _____ E.	It is limited to the collection and study of data obtained by:
+
+	1.     Observing the public behavior of the participants, or
+
+	2.     Using survey or interview procedures, AND:
+
+	BOTH OF THE FOLLOWING MUST BE CHECKED IF E-2 IS THE BASIS FOR THE REQUESTED 
+	EXEMPTION:
+
+_____ i)	The information collected about the subjects behavior does not involve sensitive subjects such as illegal or immoral conduct, drug or alcohol use, sexual behavior, mental illness, or other possibly personally embarrassing subjects AND,
+
+_____ ii)	The information collected about subjects, if it became known to outsiders, could not reasonably be expected to place the subject at risk of civil or criminal liability, or be damaging to the subjects social or financial standing or employability.
+
+8.	Attach copies of current CITI Training certificate(s) for all investigators.   Faculty Sponsors of 
+ 	student research must provide a copy of their current CITI Training certificate.  Please be sure to
+	select (enroll) and complete the appropriate series of modules based on your area / learner group.
+	URL TO CITI TRAINING:  https://about.citiprogram.org/en/homepage/
+	There are 5 different learner groups for Nicholls State University:
+
+	Faculty Researchers / Faculty Sponsors – If you are conducting research involving human subjects 
+	or if you are the faculty sponsor / supervisor of student research which does NOT involve the areas of 
+	biomedical research. 	NOTE: Nursing and Allied Health Faculty are required to complete the
+	 HIPAA module (not suggested as for all other faculty).
+
+	Student Researchers (Not Nursing/Allied Health):  Any research being conducted by a student or 
+	student group (either thesis, class project, service/experiential learning, or academic oriented research) 
+	where human subjects are involved (surveyed, experimental design, and/or observation).
+
+	IRB Members: Any member of the HSIRB Committee at Nicholls State University
+
+	Nursing and Allied Health Students:  Modules in this group include the Basic Social-Behavioral-
+		Educational Modules as well as additional required modules, as required by consensus of the 
+		Faculty within the respective College and Department.
+
+	Biomedical Data or Specimens/Researchers (Faculty and Students):  Any Faculty / Students whose 
+		Research involves the use or collection of biomedical data and/or specimens.  
+		NOTE:  Depending on the exact protocols used.  If additional data is collected by means of a 
+		survey from subjects, then the researchers (both faculty, faculty sponsors and students) are
+		required to complete additional modules (Faculty – Faculty Researchers/Research Sponsors; 
+		Students – Student Researchers (Not Nursing or Allied Health).				 
+	
+9.	STATEMENT OF RISK:
+
+The undersigned certify that they believe that the conduct of the above described research creates no risk of physical or emotional harm, or social or legal embarrassment to any participating human subject.
+
+_____________________________________
+Signature of Principal Investigator      Date
+
+
+10.	FACULTY SPONSOR (if a student is the principal investigator)
+
+______________________________________
+Signature of Faculty Sponsor             Date
+
+
+11.	RECOMMENDATION OF HSIRB REPRESENTATIVE OR HSIRB CHAIR:
+
+I recommend that the above described research project be exempt from review.
+
+				
+_______________________________         HSIRB PROTOCOL NUMBER ______________
+           Signature of Chairperson             Date                     (Assigned by HSIRB)  
+ 		                                                                   
+
+NOTE – APPROVE HSIRB Research is valid for a 12 month period of time from the date approved.  Approved research can be renewed and extended for a 1 year period at the request of the principle investigator / faculty member – PRIOR to the expiration of an existing HSIRB Protocol Number.  Projects can be renewed a maximum of two (2) times.  Any faculty wishing to continue a research project beyond year 3 must submit a new request.  If approved, a new HSIRB Protocol Number will be issued.
+
+
+The mailing or distribution of surveys or the collection of data may begin ONLY after this form has received committee approval (ALLOW 10 DAYS FOR PROCESSING) and has been properly filed with the HSIRB Representative or HSIRB Chairperson.  It must have signatures of the Principal Investigator(s) or Faculty Sponsor.  The Committee may, upon review of this application, deny the request for an exemption.  To inquire about approval status, please contact the HSIRB Representative you submitted the application to or the HSIRB Chairperson.
+
+Revised 9/2019
+IRB – get it in the beginning of June. (30 days is required)
+Marketing as a study in “decision making” .  No mention of cash or bonus points.
+Bonus points not contingent on completion. (Partial, full) – informed consent form
+Four conditions:
+Do your best
+Mere goal
+Reward goal (cash)
+Reward goal verification) – Before participants perform, they are told that their performance will be verified for accuracy. In truth, this is happening across the other three conditions but we don’t tell participants this. 
+Potential for many collaborators cross multiple institutions. 
+
+Study in decision making
+Intrinsic – contributing to the science of the mind.
+ Extrinsic – bonus points or cash, depending on the condition in question. 
+Cash, different levels. 
+
+“You’ve been randomly selected to receive a cash prize. Just send in your email address.”
+Clarify 
+
+

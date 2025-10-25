@@ -1,0 +1,55 @@
+CONJOINT ANALYSIS CLASSROOM EXERCISE - SETUP INSTRUCTIONS
+
+QUICK START (30 seconds):
+
+1. OPEN THE HTML FILES:
+   - Double-click "HTML_Apps/student_survey.html" to open in browser
+   - Double-click "HTML_Apps/instructor_dashboard.html" to open in browser
+
+2. SHARE WITH STUDENTS:
+   - If serving locally: Use Python's built-in server (see below)
+   - If hosting online: Upload HTML files to any web server
+
+3. FOR LOCAL SERVER (Recommended):
+
+   MAC/LINUX:
+   - Open Terminal
+   - Navigate to this folder
+   - Run: python3 -m http.server 8080
+   - Share URL: http://localhost:8080/HTML_Apps/student_survey.html
+
+   WINDOWS:
+   - Open Command Prompt
+   - Navigate to this folder  
+   - Run: python -m http.server 8080
+   - Share URL: http://localhost:8080/HTML_Apps/student_survey.html
+
+4. INSTRUCTOR DASHBOARD:
+   - Open: http://localhost:8080/HTML_Apps/instructor_dashboard.html
+   - Click "Load Sample Data" to see results
+
+ALTERNATIVE: DIRECT FILE ACCESS
+- Students can open HTML files directly in browser
+- No server needed for basic functionality
+- Some features may be limited without server
+
+FILES INCLUDED:
+- student_survey.html: Enhanced mobile-ready survey
+- instructor_dashboard.html: Professional dashboard for classroom
+- IRB_Materials/: Complete ethics applications
+- Documentation/: Setup guides and references
+
+FEATURES:
+✓ Mobile-responsive design
+✓ Cost constraint terminology  
+✓ Anonymous data collection
+✓ Real trade-offs between benefits
+✓ Professional classroom presentation
+
+SUPPORT:
+- Check README files in Documentation/ folder
+- Test on mobile devices before class
+- Have backup plan (screenshots) if tech fails
+
+Created: September 2025
+Version: Phase 1 Complete (Mobile-Ready)

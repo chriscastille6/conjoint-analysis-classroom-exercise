@@ -1,0 +1,78 @@
+cff-version: 1.2.0
+message: "If you use this educational resource, please cite it as below."
+type: software
+title: "Total Rewards Optimization: A Conjoint Analysis Classroom Exercise"
+abstract: "An open educational resource for teaching conjoint analysis and total rewards optimization in graduate-level economics and management courses. This interactive classroom exercise helps students understand how to quantify employee preferences and make data-driven decisions about compensation and benefits."
+authors:
+  - family-names: Castille
+    given-names: Christopher M.
+    email: christopher.castille@nicholls.edu
+    affiliation: "Nicholls State University"
+    orcid: "https://orcid.org/0000-0000-0000-0000"  # Update with your ORCID
+  - family-names: Meder
+    given-names: Martin
+    email: martin.meder@nicholls.edu
+    affiliation: "Nicholls State University"
+repository-code: "https://github.com/ccastillec/website"
+url: "https://osf.io/XXXXX/"  # Update when OSF project created
+license: CC-BY-4.0
+keywords:
+  - conjoint analysis
+  - discrete choice
+  - total rewards
+  - compensation
+  - labor economics
+  - HR analytics
+  - people analytics
+  - classroom exercise
+  - open educational resource
+  - graduate education
+version: 1.0.0
+date-released: "2025-10-08"
+identifiers:
+  - type: doi
+    value: "10.17605/OSF.IO/XXXXX"  # Update when DOI generated
+    description: "OSF DOI"
+references:
+  - type: article
+    authors:
+      - family-names: Slade
+        given-names: Edward P.
+      - family-names: Smith
+        given-names: W. Joseph
+      - family-names: Moskowitz
+        given-names: Howard R.
+    title: "How Microsoft optimized its investment in people after the dot-com era"
+    year: 2002
+    journal: "Human Resource Planning"
+    volume: 25
+    issue: 2
+  - type: article
+    authors:
+      - family-names: Mas
+        given-names: Alexandre
+      - family-names: Pallais
+        given-names: Amanda
+    title: "Valuing Alternative Work Arrangements"
+    year: 2017
+    journal: "American Economic Review"
+    volume: 107
+    issue: 12
+    doi: "10.1257/aer.20161500"
+  - type: article
+    authors:
+      - family-names: Mas
+        given-names: Alexandre
+      - family-names: Pallais
+        given-names: Amanda
+    title: "Labor Supply and the Value of Non-Work Time: Experimental Estimates from the Field"
+    year: 2019
+    journal: "American Economic Review: Insights"
+    volume: 1
+    issue: 1
+    doi: "10.1257/aeri.20180070"
+contact:
+  - email: christopher.castille@nicholls.edu
+    name: "Christopher M. Castille"
+
+

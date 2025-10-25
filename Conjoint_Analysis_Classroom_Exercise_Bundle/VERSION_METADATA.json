@@ -1,0 +1,103 @@
+{
+  "version": "20251008_164648",
+  "project_id": "conjoint_total_rewards_2025",
+  "files": [
+    {
+      "path": "/Users/ccastille/Documents/GitHub/Website/cnjoint analysis/Conjoint_Analysis_Classroom_Exercise_Bundle/Documentation/README_classroom.md",
+      "name": "README_classroom.md",
+      "size_bytes": 4283,
+      "modified": "2025-09-12 16:16:38",
+      "hash_md5": "fcc441826128c8d57bff68733f227b35",
+      "type": "md"
+    },
+    {
+      "path": "/Users/ccastille/Documents/GitHub/Website/cnjoint analysis/Conjoint_Analysis_Classroom_Exercise_Bundle/Documentation/README.md",
+      "name": "README.md",
+      "size_bytes": 3194,
+      "modified": "2025-09-12 16:16:38",
+      "hash_md5": "15579e202e7c2d0b940d5597d327746f",
+      "type": "md"
+    },
+    {
+      "path": "/Users/ccastille/Documents/GitHub/Website/cnjoint analysis/Conjoint_Analysis_Classroom_Exercise_Bundle/Documentation/Slade_Microsoft_people_investment.txt",
+      "name": "Slade_Microsoft_people_investment.txt",
+      "size_bytes": 43382,
+      "modified": "2025-09-12 16:16:38",
+      "hash_md5": "5d847bc5e2a90b97b6506972c961295a",
+      "type": "txt"
+    },
+    {
+      "path": "/Users/ccastille/Documents/GitHub/Website/cnjoint analysis/Conjoint_Analysis_Classroom_Exercise_Bundle/HTML_Apps/instructor_dashboard.html",
+      "name": "instructor_dashboard.html",
+      "size_bytes": 9895,
+      "modified": "2025-09-12 16:16:31",
+      "hash_md5": "18cb0a2f85803c88af9fd3606676433c",
+      "type": "html"
+    },
+    {
+      "path": "/Users/ccastille/Documents/GitHub/Website/cnjoint analysis/Conjoint_Analysis_Classroom_Exercise_Bundle/HTML_Apps/student_survey.html",
+      "name": "student_survey.html",
+      "size_bytes": 27607,
+      "modified": "2025-09-12 16:16:31",
+      "hash_md5": "46f83aa6db192dd930dda1857496434f",
+      "type": "html"
+    },
+    {
+      "path": "/Users/ccastille/Documents/GitHub/Website/cnjoint analysis/Conjoint_Analysis_Classroom_Exercise_Bundle/Instructor_Quick_Start.md",
+      "name": "Instructor_Quick_Start.md",
+      "size_bytes": 2236,
+      "modified": "2025-09-12 16:17:25",
+      "hash_md5": "9d1d6697856a08d20aa32003b2fde7b1",
+      "type": "md"
+    },
+    {
+      "path": "/Users/ccastille/Documents/GitHub/Website/cnjoint analysis/Conjoint_Analysis_Classroom_Exercise_Bundle/IRB_Materials/Conjoint_Analysis_Classroom_Exercise_IRB_Application_Complete.docx",
+      "name": "Conjoint_Analysis_Classroom_Exercise_IRB_Application_Complete.docx",
+      "size_bytes": 18883,
+      "modified": "2025-09-12 16:16:34",
+      "hash_md5": "4d9cab7dd6538b9f4c1e24eaba89aac6",
+      "type": "docx"
+    },
+    {
+      "path": "/Users/ccastille/Documents/GitHub/Website/cnjoint analysis/Conjoint_Analysis_Classroom_Exercise_Bundle/IRB_Materials/Conjoint_Analysis_Classroom_Exercise_IRB_Application.docx",
+      "name": "Conjoint_Analysis_Classroom_Exercise_IRB_Application.docx",
+      "size_bytes": 18249,
+      "modified": "2025-09-12 16:16:34",
+      "hash_md5": "e914177065528b90a5af4fee3f019cbb",
+      "type": "docx"
+    },
+    {
+      "path": "/Users/ccastille/Documents/GitHub/Website/cnjoint analysis/Conjoint_Analysis_Classroom_Exercise_Bundle/README_Bundle.md",
+      "name": "README_Bundle.md",
+      "size_bytes": 5372,
+      "modified": "2025-09-12 16:16:57",
+      "hash_md5": "ec5d02f3dce2567a5c1c1ba742680bdc",
+      "type": "md"
+    },
+    {
+      "path": "/Users/ccastille/Documents/GitHub/Website/cnjoint analysis/Conjoint_Analysis_Classroom_Exercise_Bundle/start_exercise.bat",
+      "name": "start_exercise.bat",
+      "size_bytes": 550,
+      "modified": "2025-09-12 16:17:14",
+      "hash_md5": "093411c860881f498c2a23e4425f337b",
+      "type": "bat"
+    },
+    {
+      "path": "/Users/ccastille/Documents/GitHub/Website/cnjoint analysis/Conjoint_Analysis_Classroom_Exercise_Bundle/start_exercise.py",
+      "name": "start_exercise.py",
+      "size_bytes": 2228,
+      "modified": "2025-09-12 16:17:07",
+      "hash_md5": "c00e69ed942fe6fdea1444500a8f07d8",
+      "type": "py"
+    },
+    {
+      "path": "/Users/ccastille/Documents/GitHub/Website/cnjoint analysis/Conjoint_Analysis_Classroom_Exercise_Bundle/VERSION_METADATA.json",
+      "name": "VERSION_METADATA.json",
+      "size_bytes": 4069,
+      "modified": "2025-10-08 16:45:24",
+      "hash_md5": "98808c446300efd34857dfc392715df2",
+      "type": "json"
+    }
+  ],
+  "created_at": "2025-10-08 16:46:48"
+}

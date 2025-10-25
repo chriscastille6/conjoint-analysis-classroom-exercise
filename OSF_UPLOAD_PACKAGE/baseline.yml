@@ -1,0 +1,40 @@
+# Baseline Total Compensation Configuration
+# Original baseline: $64K; Reduced budget: $59K (net loss of $5K)
+
+baseline_total: 64000
+reduced_total: 59000
+net_loss_required: 5000
+
+# Component baseline values (in USD)
+components:
+  base_salary: 45000
+  annual_raises: 2000
+  health: 5000
+  retirement: 3500
+  pto: 2500
+  tuition: 1500
+  certifications: 1000
+  managerial_training: 2000
+  flexibility: 1500
+
+# Flexibility valuation rules
+# $750 per WFH day
+flexibility_rules:
+  onsite: 0       # 0 WFH days
+  hybrid: 1500    # 2 WFH days @ $750/day
+  remote: 3750    # 5 WFH days @ $750/day
+
+# Manager quality rules
+manager_rules:
+  average: 0
+  good: 3000      # Additional investment for good manager
+
+# Development thresholds for narrative descriptions
+development_thresholds:
+  none: 0
+  basic_min: 500
+  basic_max: 1500
+  standard_min: 1600
+  standard_max: 3000
+  enhanced_min: 3001
+

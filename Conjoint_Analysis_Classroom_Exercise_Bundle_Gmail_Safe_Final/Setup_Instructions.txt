@@ -1,0 +1,129 @@
+SETUP INSTRUCTIONS FOR CONJOINT ANALYSIS CLASSROOM EXERCISE
+============================================================
+
+QUICK START (5 MINUTES)
+-----------------------
+
+Option 1: Direct File Opening (Simplest)
+-----------------------------------------
+1. Navigate to the HTML_Apps folder
+2. Double-click "student_survey.html" - this opens the student view
+3. Double-click "instructor_dashboard.html" - this opens the instructor view
+4. Students can access the survey by opening the file on their own devices
+
+Note: This works but students won't see each other's responses in real-time.
+
+
+Option 2: Simple HTTP Server (Recommended for Classroom)
+---------------------------------------------------------
+This allows multiple students to access the same application.
+
+For Mac/Linux:
+1. Open Terminal
+2. Navigate to the HTML_Apps folder:
+   cd /path/to/HTML_Apps
+3. Start the server:
+   python3 -m http.server 8083
+4. Students navigate to: http://YOUR_COMPUTER_IP:8083/student_survey.html
+5. Instructor navigates to: http://YOUR_COMPUTER_IP:8083/instructor_dashboard.html
+
+For Windows:
+1. Open Command Prompt
+2. Navigate to the HTML_Apps folder:
+   cd C:\path\to\HTML_Apps
+3. Start the server:
+   python -m http.server 8083
+4. Students navigate to: http://YOUR_COMPUTER_IP:8083/student_survey.html
+5. Instructor navigates to: http://YOUR_COMPUTER_IP:8083/instructor_dashboard.html
+
+To find your computer's IP address:
+- Mac: System Preferences → Network → Your connection (shows IP)
+- Windows: Command Prompt → type "ipconfig" → look for IPv4 Address
+- Linux: Terminal → type "ifconfig" or "ip addr"
+
+
+BEFORE CLASS
+------------
+1. Review README_Bundle.md for complete overview
+2. Read IRB_Materials/IRB_Application_Updated_Text_Version.md for protocol
+3. Review Documentation/README_classroom.md for teaching guidance
+4. Test both HTML files on your computer
+5. Prepare discussion questions based on teaching notes
+
+
+DURING CLASS
+------------
+1. Introduction (5 min)
+   - Explain exercise purpose
+   - Emphasize voluntary participation and anonymity
+   - Present the $64K baseline → $59K scenario
+
+2. Student Survey (20 min)
+   - Students access student_survey.html
+   - Complete 8 choice tasks
+   - Answer retention questions
+   - Wait for group work instructions
+
+3. Group Work (10 min)
+   - Break class into 4 groups
+   - Groups design new benefit packages
+   - Instructor enters packages into system
+
+4. Final Round & Assessment (10 min)
+   - Students complete final choice round
+   - Students complete 9 assessment questions
+
+5. Class Discussion (15-20 min)
+   - Open instructor_dashboard.html
+   - Present aggregate results
+   - Discuss stated vs. revealed preferences
+   - Analyze turnover costs
+   - Connect to labor economics theory
+
+
+TROUBLESHOOTING
+---------------
+
+Problem: HTML files won't open
+Solution: Right-click → Open With → Choose your web browser
+
+Problem: Charts not displaying
+Solution: Ensure JavaScript is enabled in browser settings
+
+Problem: Students can't access the server
+Solution: 
+- Verify firewall isn't blocking port 8083
+- Ensure students are on the same network
+- Double-check IP address
+
+Problem: Python server won't start
+Solution:
+- Verify Python is installed (type "python3 --version" or "python --version")
+- Try a different port: python3 -m http.server 8080
+
+
+TECHNICAL SUPPORT
+-----------------
+Dr. Christopher Castille
+Email: christopher.castille@nicholls.edu
+Phone: 985-449-7015
+
+Dr. Martin Meder
+Phone: 985-448-4237
+
+
+IMPORTANT NOTES
+---------------
+- All data is stored locally in the browser (anonymous)
+- No internet connection required after initial setup
+- Exercise takes approximately 45-50 minutes total
+- Works on smartphones, tablets, and computers
+- Ensure all students are 18+ and participation is voluntary
+
+
+VERSION INFORMATION
+-------------------
+Bundle Version: Final (October 2025)
+Last Updated: October 10, 2025
+
+

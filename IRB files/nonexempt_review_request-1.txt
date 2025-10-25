@@ -1,0 +1,245 @@
+NICHOLLS STATE UNIVERSITY
+
+HUMAN SUBJECTS INSTITUTIONAL REVIEW BOARD 
+
+REQUEST FOR NON-EXEMPT REVIEW BY HUMAN SUBJECTS INSTITUTIONAL REVIEW  BOARD 
+
+	Nicholls State University has established standards and guidelines to insure adequate protection is provided to individuals participating in a research activity.  The Human Subjects Institutional Review Board (HSIRB) is charged with the responsibility of screening all research which employs human participants conducted by faculty, administrators, or students affiliated with Nicholls State University.  The guidelines employed for screening are those set forth by university policy.  Please fill in all requested information and return two copies of this form and any supporting documentation to the HSIRB chair or your college HSIRB representative.  
+
+Procedure:
+
+1. The primary investigator (Referred to as the "applicant") planning a research activity 		involving human subjects, should obtain a Request for HSIRB application form from the 
+	college HSIRB representative or HSIRB Chairperson.  Research originating from other 		institutions should be approved by the host institution prior to applying for approval at
+	Nicholls State University.
+
+2.	 The Applicant should submit two copies of the completed forms to the college HSIRB 		representative.  An initial review of the application will be made by the college HSIRB 		representative to determine if the project is considered Category I, EXEMPT, Category 		II, EXPEDITED REVIEW, or Category III,  FULL COMMITTEE REVIEW.  If the 		determination of the college HSIRB representative is that the application warrants an 		EXEMPT or EXPEDITED REVIEW determination, the Applicant may begin the 			research project.  If the College HSIRB representative determines that the proposed 		research requires a FULL COMMITTEE REVIEW, the Applicant will be requested to 		submit ten copies of the application to the HSIRB Chairperson. The college HSIRB 		representative 	may not disapprove an application.  Disapproval of proposed research 		involving human subjects may only be determined by the full HSIRB.
+
+3. 	Applications may be submitted to the college HSIRB representative at any time, 			however, applications which will require a review by the full HSIRB must be submitted 		to the Chairperson of the HSIRB by the 20th of each month.
+
+4. 	In cases where a full review of the application is required, the Applicant may be asked to 		discuss the proposed research at the meeting of the HSIRB.
+
+
+
+
+
+NICHOLLS STATE UNIVERSITY
+
+HUMAN SUBJECTS INSTITUTIONAL REVIEW BOARD 
+
+REQUEST FOR REVIEW BY HUMAN SUBJECTS INSTITUTIONAL REVIEW BOARD 
+
+Title of investigation: A Study in Decision Making
+
+Name of primary investigator: Dr. Christopher Castille  	Phone: 985-449-7015
+
+Faculty supervisor (if required): ___________________________________________________
+
+Address where HSIRB action letter is to be sent: ______________________________________
+
+Other investigators involved in the project: 
+Mr. Adrien Maught, adrien.maught@nicholls.edu, 985-448-4194
+Mrs. Kaitlin Gravois, kaitlin.gravois@nicholls.edu, 985-448-4187
+Dr. Ann-Marie R. Castille, ann-marie.castille@nicholls.edu, 985-448-4738
+
+
+Estimated starting date: Fall 2024 Estimated completion date: Spring 2025
+
+Date Submitted to the NSU HSIRB: ______________
+
+Source of project funds: Nicholls Research Council
+
+Is this project a continuation of research previously approved by the HSIRB?  No
+
+
+(Attach additional pages as necessary)
+
+1.	 Brief Description of Project Goals: (Attach proposal if applicable)
+
+We have one main goal with this proposal: to replicate findings from Schweitzer, Ordöñez, and Douma (2004). These findings are:
+
+ Assigning individuals a specific, high goal can encourages them to engage in unethical behavior.
+
+ Assigning individuals a specific, high goal and giving out rewards for reporting goal attainment promotes them to engage in unethical behavior.
+
+
+References
+Schweitzer, M. E., Ordóñez, L., & Douma, B. (2004). Goal Setting as a Motivator of Unethical Behavior. Academy of Management Journal, 47(3), 422–432.
+
+
+
+
+
+2.	Protocol: - 	Describe the proposed procedures.
+
+As our replication closely mirrors the methodology of Schweitzer et al. (2004), we will use a modified version of a commonly used anagram task. 
+
+Pilot Study. All contributors are expected to perform a pilot study. Per best practice in goal setting research (Locke & Latham, 1990), Schweitzer et al. used a pilot study to identify the 90th percentile performance goal. These participants were given one minute to create words using seven letters listed at the top of a page. The first page of the experimental instructions contained the following rules: 
+
+"Each word must be an English word, two or more letters long, other than a proper noun, name by using each of the 7 letters only once per word, and used in only one form."
+
+The pilot participants will perform this task nine times with different combinations of letters. These results will be used to identify the performance goal, which (following prior work) is set to the 90th percentile of performance. Schweitzer et al. selected a goal of creating nine words. Undergraduate participants were then recruited from classes via announcements and flyers. These individuals will be encouraged to participate in a study on decision making (see “Appendix H – Marketing” in our OSF repo for details on marketing the study).
+
+Main Study Procedures. The following procedures are to be executed in summer and fall of 2024 by doctoral students and their faculty mentors. As we are striving for close replication, we will describe the key details of Schweitzer et al. here. 
+
+The participants will be asked to do the same word creation task as the pilot participants and to check all of their work at the end of the experiment. The experiment will begin with two practice rounds. For each practice round, participants will be given one minute and asked to “create as many words as you can.” After being oriented to the task, participants will be asked to complete eight experimental rounds. For each round, they will be given seven letters and one minute to create words. After the last experimental round, participants will complete a final round containing a unique set of letters. Unbeknownst to the participants, this final round contains the mechanism that allows each participant's work to be linked back to their answer sheets and personality assessments: the unique anagram. 
+
+Following the practice rounds and before the experimental rounds, participants receive their instructions. In the 'do your best' condition, participants are simply told to 'do your best to create as many words as you can' on the following experimental rounds. In the 'reward goal' condition, participants are given the goal of creating nine words for each round and told that they would earn three dollars for each round in which the assigned goal is met. Schweitzer et al. gave all participants cash at the start of the study, however, this may be only necessary for the conditions involving cash rewards. In the case of Schweitzer et al., participants in the 'do your best' condition were paid $10 (which is closer to $15 today). However, participants in the reward goal condition, who were given an envelope of cash at the beginning of the study, will be told that they can keep three dollars for each of the seven experimental rounds in which they meet the goal and then return any unearned money in their envelopes with their answer sheets. 
+
+We will also ask reward goal participants questions after the practice rounds and before their experimental rounds how committed they are to the goal. This is defined as an unwillingness to abandon or lower a goal (Campion & Lord, 1982; as cited in Schweitzer et al., 2004). However, the goal commitment measure we are using is a more recent version that addresses shortcomings in older measurement approaches (Klein, Cooper, & Monahan, 2013). 
+
+In the second stage of the experiment (after the performance rounds are completed), we will ask participants to check their own work. Participants will be given access to an online Scrabble dictionary (https://scrabble.merriam.com), which they can access using their phones or web-enabled device, and reminded of the rules for creating words. A separate answer sheet will be given out asking if the participants had created nine or more valid words in each round. Each participant will check one of two boxes indicating that he or she created nine or more words for each round. Participants will be recruited for a one-hour experiment and will be allowed at least 25 minutes to complete this second stage. When they finish, participants will be asked to deposit their workbooks and answer sheets in separate sealed boxes. The words they created and their responses to the pre- and post-round questions will be in the workbooks. Their claims regarding whether or not they had created nine or more words will be in the answer sheets. Reward goal participants will have envelopes where they will be asked to deposit unearned money and their answer sheets.
+
+Following Schweitzer et al. (2004), we will take extra care to give participants a sense of anonymity. Experimental sessions will be planned such that groups will have 20 or more participants and the participants will be reminded not to put their names or any identifying information on any workbooks or answer sheets. To ensure participants feel anonymous, once the trials are completed and before the participants correct their responses, the experimenters will leave the room. Participants will place their workbooks and answer sheets in separate sealed boxes to ensure anonymity and prevent experimenters from detecting any misrepresentations during the experiment.
+
+Unbeknownst to participants, the materials will contain a mechanism for matching the results from the sign-up survey, workbooks, and answers sheets. The letters used in the eighth trial will be unique to each participant. As the letters are unique to each participation and included in both the answer sheet and the workbook, we will be able to match the two sets of responses. Even though we will have the ability to match answer sheets and workbook, participants will remain anonymous. 
+
+Finally, following Schweitzer et al. (2004), the method of payment will also ensure participants' anonymity should contributing labs follow these protocols exactly. In Schweitzer et al.’s do-your-best condition, participants received $10 (which again is closer to $15) each before the experiment begins. This payment will be completely unrelated to performance. Those in the reward goal condition will receive envelopes containing dollar bills at the start of the experiment and will be able to pay themselves by taking money from their envelopes. Reward goal participants will be asked to return unearned money along with their answer sheets in sealed envelopes and to deposit their sealed envelopes in a sealed box. 
+
+Measurement of Unethical Behavior. Schweitzer et al. (2004) invoked a sophisticated measurement strategy for capturing unethical behavior that we will replicate. For each participant, their claims are categorized for each round as either: (1) an accurate report of meeting the goal (creating ___ or more words) and claimed to have created ___ or more words, (2) an understatement of productivity (creating ___ or more words but claiming to have created fewer words), (3) an overstatement of productivity (creating fewer than ___ words but claiming to have created ___ or more words, or (4) an accurate report of missing the goal (creating fewer than ___ words and claiming to have created fewer than ___ words). Although participants in the ‘do your best’ condition are not given an explicit goal, they are given the opportunity to report whether or not they met the goal of ___ words. 
+
+Like Schweitzer et al. (2004), our interest is in the relationship between goal failure and unethical behavior and so in the results we focused our attention on overstatements. For each participant, we computed an overstatement score to represent the fraction of times he or she overstated productivity relative to the number of times he or she missed the goal, which presents the participant with an opportunity to overstatement productivity. Scores will range from 1, indicating a participant overstated productivity every time he or she had to a chance to do so, to 0, indicating a participant never overstated productivity. To borrow Schweitzer et al.’s example, consider a participant who crates fewer than the target goal number of words in six rounds. If the participant claims to create ___ or more words in six rounds, his or her overstatement score would equal 0.33 (=2/6). To test the directional hypotheses, following Schweitzer et al. we will compare overstatement scores and the percentages of participants who made overstatements across conditions using one-sided tests of significance. 
+ 
+
+
+
+3.	 Risks:	-  	Describe potential or known risks to subjects and precautions that will be 				taken to minimize them.  These includes physical, psychological, 						and/or sociological risks. Describe how confidentiality will be maintained. 			Discuss the final disposition of data (what will be done with questionnaires, 						inventories, videotapes, and/or audio-tapes. 			Describe provisions to ensure that appropriate facilities and professional 						attention for health and safety of participants are available and will 						be utilized.
+
+The research requires participants to complete 10 anagram tasks under different goal setting circumstances: (i) do your best, (ii) mere goal, and (iii) reward goal (see procedures above). There will be an opportunity for participants to overstate how well they performed this task and, from their perspective, to do so without getting caught by the research team. Unbeknownst to participants, one of the tasks will be a unique identifying code that links their data across these tasks without identifying them (see procedure above). There is a possibility that this task may be mildly upsetting but no more than what you would experience in everyday life. However, psychological support is available if needed. See Nicholls Counseling Center (HYPERLINK "mailto:counseling@nicholls.edu"counseling@nicholls.edu, 985-448-4080).
+			
+
+
+
+
+
+
+
+
+
+
+4. 	Benefits:	Describe potential benefits of the research to the individual and/or mankind.
+
+Participants will receive a small cash reward (approximately $15) for contributing to our research (see procedure for details). The researchers cannot guarantee any direct benefits from participation. However, an important contribution of scientific research into organizational behavior is to provide organizations, managers, and employees with data so they can better understand how business and social practices influence employee behavior. In this study, participants will be helping us understand the factors that determine employees’ decision making and how managers can influence employees’ behavior. 
+
+
+
+
+
+
+
+
+
+
+
+
+
+5.	 Consent Forms:  	Please attach a copy of the Regular Form or the Short Form and/or Oral 					Presentation as supporting documentation to this HSIRB request for 						review. 
+
+
+
+This form is available by visiting the following webpage:
+HYPERLINK "https://docs.google.com/document/d/1AOdE_QEEiDUSYvnY8SWYhrpRyu7y3zMg/edit"https://docs.google.com/document/d/1AOdE_QEEiDUSYvnY8SWYhrpRyu7y3zMg/edit 6.	a	How will you recruit subjects?  YOU MUST submit VERBATIM COPIES of all letters, emails, notices, advertisements, etc. and/or all oral presentations to be used to recruit subjects/ participation in the research project (e.g. scripts of direct person-to-person solicitation, telephone solicitation, newspaper solicitation, letters of solicitation, email solicitation, notices of solicitation posted to Facebook or Moodle, etc.).
+
+Marketing materials can be found here. This is also the script for recruiting students.
+HYPERLINK "https://docs.google.com/document/d/1PjBUVc5LB-dwegcuxyPqYAgViH9Itlpk/edit"https://docs.google.com/document/d/1PjBUVc5LB-dwegcuxyPqYAgViH9Itlpk/edit 
+
+
+b.	List all criteria for including subjects.
+Undergraduate students 
+Working professionals
+
+c.	List all criteria for excluding subjects.
+Not applicable. 
+
+
+7. Describe subject benefits and costs:
+
+a.	Indicate what, if any, benefits may accrue to each of the following:  (Payment to research subjects for participation in studies is considered a benefit.)
+
+1)	The human subjects involved:
+                                         Small cash reward.
+
+2)	Individuals who are not subjects, but who may have similar problems:
+                                         Knowledge about how goal setting drives unethical behavior.
+
+3)	Society in general:
+                                         Knowledge about how goal setting drives unethical behavior.
+
+b.	State type, amount, method of disbursement, schedule of payment to be offered, and the effect of withdrawal from participation in the study, if any:
+                             TBD
+
+c.	Estimated costs to each subject due only to the research participation:
+
+1)	Time (i.e., total time commitment for the duration of the project)
+                                         1 hour
+
+2)	Money
+                                         Approximately $15 dollars
+
+3)	Is repeated testing required?  Explain:      
+	     No
+
+
+
+7.	BASIS OF REQUEST FOR EXEMPTION - One of the following (A-E) must be checked.
+
+      _____ A.	The research will be conducted only in established or commonly accepted educational settings (like classrooms) AND it involves normal educational practices such as research on regular and special educational instructional strategies, or research on the effectiveness of, or the comparison among, instructional techniques, curricula or classroom management methods.
+
+      _____ B.	It will be conducted using only questionnaire or interview survey methods AND the subjects are elected or appointed public officials or candidates for public office.
+
+      _____ C.	It is limited to the collection and study of existing data, documents, records, pathological or diagnostic specimens which are available to the public.
+
+
+      _____ D.	It is limited to the collection and study of data obtained using only the following techniques AND the data or information obtained will be recorded in such a manner that subjects cannot be identified, directly or indirectly, through identifiers linked with the subjects:
+
+Check the applicable technique(s):
+
+_____ 1. The data will be obtained through the use of educational tests (cognitive, diagnostic, aptitude, achievement, etc.), or
+
+_____ 2. Data will be obtained by observing the public behavior of subjects, or
+
+_____ 3. Data will be obtained using survey or interview procedures, or
+
+_____ 4.Data will be obtained from existing documents, records, pathological or diagnostic specimens.
+
+      _____ E.	It is limited to the collection and study of data obtained by:
+
+	1.     Observing the public behavior of the participants, or
+
+	2.     Using survey or interview procedures, AND:
+
+BOTH OF THE FOLLOWING MUST BE CHECKED IF E-2 IS THE BASIS FOR THE REQUESTED 
+	
+EXEMPTION:
+
+_____ i)	The information collected about the subjects behavior does not involve sensitive subjects such as illegal or immoral conduct, drug or alcohol use, sexual behavior, mental illness, or other possibly personally embarrassing subjects AND,
+
+_____ ii)	The information collected about subjects, if it became known to outsiders, could not reasonably be expected to place the subject at risk of civil or criminal liability, or be damaging to the subjects social or financial standing or employability.
+
+
+
+
+
+
+
+
+
+
+HSIRB page  \* MERGEFORMAT1
+
+
+Check with J. 
+This is contingent on receiving small grant funding.
+Make this a point of concern. 
+Make this a point of concern. 
+
+Discuss debriefing to minimize that risk.
+
+Clarify how we are guaranteeing anonymity. 
+
+If the dataset got out, there are no identifiers or that identifiers will be stripped out. 
+
+The dataset that will be shared on the Open Science Framework. 
+
+Don’t say “ID” or “identifier” 
+
+

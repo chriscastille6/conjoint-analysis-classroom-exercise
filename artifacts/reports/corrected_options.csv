@@ -1,0 +1,17 @@
+Task,Option,Salary_K,Training_K,Manager,Flexibility,Training_Cost,Manager_Cost,Flex_Cost,Salary_Cost,Total,Net_Loss,Valid
+task1,A,45,1,average,onsite,1000,0,0,45000,59000,5000,TRUE
+task1,B,37,4.5,good,hybrid,4500,3000,1500,37000,59000,5000,TRUE
+task2,A,43.5,2.5,average,onsite,2500,0,0,43500,59000,5000,TRUE
+task2,B,39.8,2.5,average,remote,2500,0,3750,39800,59050,4950,FALSE
+task3,A,38.5,4.5,good,onsite,4500,3000,0,38500,59000,5000,TRUE
+task3,B,38.2,4,average,remote,4000,0,3750,38200,58950,5050,FALSE
+task4,A,38,3.5,good,hybrid,3500,3000,1500,38000,59000,5000,TRUE
+task4,B,38.8,3.5,average,remote,3500,0,3750,38800,59050,4950,FALSE
+task5,A,42,2.5,average,hybrid,2500,0,1500,42000,59000,5000,TRUE
+task5,B,39.5,3.5,good,onsite,3500,3000,0,39500,59000,5000,TRUE
+task6,A,38.2,4,average,remote,4000,0,3750,38200,58950,5050,FALSE
+task6,B,39,2.5,good,hybrid,2500,3000,1500,39000,59000,5000,TRUE
+task7,A,36.2,3,good,remote,3000,3000,3750,36200,58950,5050,FALSE
+task7,B,44.5,1.5,average,onsite,1500,0,0,44500,59000,5000,TRUE
+task8,A,36.5,5,good,hybrid,5000,3000,1500,36500,59000,5000,TRUE
+task8,B,43,3,average,onsite,3000,0,0,43000,59000,5000,TRUE

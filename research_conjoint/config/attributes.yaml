@@ -1,0 +1,157 @@
+# Attribute Definitions for Conjoint Analysis
+# Employee Total Rewards Package Attributes
+
+attributes:
+  # Base salary (in thousands of dollars)
+  salary:
+    name: "Base Salary"
+    description: "Annual base salary before bonuses and benefits"
+    type: "continuous"
+    levels: [80, 100, 120]
+    units: "thousands of dollars"
+    coding: "linear"
+    cost_per_unit: 1.0  # Cost per $1K increase
+    
+  # Training and development budget
+  training:
+    name: "Training Budget"
+    description: "Annual budget for professional development and training per employee"
+    type: "continuous"
+    levels: [0, 2, 5]
+    units: "thousands of dollars"
+    coding: "linear"
+    cost_per_unit: 1.0  # Cost per $1K increase
+    
+  # Manager quality
+  manager:
+    name: "Manager Quality"
+    description: "Quality of direct supervisor and management support"
+    type: "categorical"
+    levels: ["average", "good"]
+    coding: "effects"
+    cost_per_unit: 3.0  # Cost to upgrade from average to good
+    
+  # Work flexibility
+  flexibility:
+    name: "Work Flexibility"
+    description: "Location flexibility and remote work options"
+    type: "categorical"
+    levels: ["onsite", "hybrid", "remote"]
+    coding: "effects"
+    cost_per_unit: 0.5  # Cost per flexibility level increase
+
+# Attribute level descriptions for survey display
+level_descriptions:
+  salary:
+    80: "$80,000 per year"
+    100: "$100,000 per year"
+    120: "$120,000 per year"
+    
+  training:
+    0: "No training budget"
+    2: "$2,000 training budget per employee"
+    5: "$5,000 training budget per employee"
+    
+  manager:
+    average: "Average manager (standard support)"
+    good: "Good manager (high-quality support and development)"
+    
+  flexibility:
+    onsite: "Onsite (5 days per week in office)"
+    hybrid: "Hybrid (3 days per week in office)"
+    remote: "Remote (work from home)"
+
+# Budget constraints
+budget:
+  total_budget: 59  # Total budget constraint in $K
+  fixed_costs:
+    health_insurance: 5.0
+    retirement_401k: 3.5
+    paid_time_off: 2.5
+    annual_raises: 2.0
+  variable_attributes: ["salary", "training", "manager", "flexibility"]
+
+# Survey display settings
+display:
+  # Attribute order in survey
+  attribute_order: ["salary", "training", "manager", "flexibility"]
+  
+  # Visual styling
+  highlight_differences: true
+  show_budget_breakdown: true
+  show_cost_implications: true
+  
+  # Choice task formatting
+  choice_format: "table"  # table, cards, or list
+  show_total_value: true
+  show_differences_from_baseline: true
+
+# Baseline package for comparison
+baseline:
+  salary: 100
+  training: 2
+  manager: "average"
+  flexibility: "onsite"
+  total_value: 59
+
+# Validation settings
+validation:
+  # Holdout tasks (fixed choice sets for validation)
+holdout_tasks:
+  - task_id: "holdout_1"
+    alternatives:
+      - salary: 90
+        training: 3
+        manager: "good"
+        flexibility: "hybrid"
+      - salary: 110
+        training: 1
+        manager: "average"
+        flexibility: "onsite"
+  - task_id: "holdout_2"
+    alternatives:
+      - salary: 85
+        training: 4
+        manager: "average"
+        flexibility: "remote"
+      - salary: 115
+        training: 0
+        manager: "good"
+        flexibility: "onsite"
+  - task_id: "holdout_3"
+    alternatives:
+      - salary: 95
+        training: 2
+        manager: "good"
+        flexibility: "onsite"
+      - salary: 105
+        training: 2
+        manager: "average"
+        flexibility: "hybrid"
+
+# Attention check tasks
+attention_checks:
+  - task_id: "attention_1"
+    description: "Choose the option with higher salary"
+    alternatives:
+      - salary: 90
+        training: 2
+        manager: "average"
+        flexibility: "onsite"
+      - salary: 110
+        training: 2
+        manager: "average"
+        flexibility: "onsite"
+    correct_choice: 2
+  - task_id: "attention_2"
+    description: "Choose the option with remote work"
+    alternatives:
+      - salary: 100
+        training: 2
+        manager: "average"
+        flexibility: "onsite"
+      - salary: 100
+        training: 2
+        manager: "average"
+        flexibility: "remote"
+    correct_choice: 2

@@ -1,0 +1,96 @@
+# Research-Grade Conjoint Analysis Study Configuration
+# Bayesian Adaptive Conjoint Analysis for Pilot Studies
+
+study:
+  name: "Employee Preferences Conjoint Analysis"
+  version: "1.0"
+  description: "Research-grade Bayesian adaptive conjoint analysis for measuring employee preferences in total rewards packages"
+  
+# Sample size and design parameters
+sample:
+  target_n: 40                    # Target sample size (30-50 range)
+  min_n: 30                       # Minimum acceptable sample size
+  max_n: 50                       # Maximum sample size
+  
+# Choice experiment design
+design:
+  n_tasks_per_respondent: 12      # Number of choice tasks per respondent
+  n_alternatives_per_task: 2      # Alternatives per choice task
+  n_holdout_tasks: 3              # Holdout tasks for validation
+  randomize_task_order: true      # Randomize task presentation order
+  
+# Bayesian estimation parameters
+bayesian:
+  # Prior distributions for hierarchical model
+  prior_mean: 0.0                 # Mean of population-level priors
+  prior_scale: 10.0               # Scale of population-level priors
+  
+  # MCMC parameters
+  n_chains: 4                     # Number of MCMC chains
+  n_iter: 2000                   # Total iterations per chain
+  n_warmup: 1000                 # Warmup iterations
+  adapt_delta: 0.95              # Target acceptance rate
+  
+  # Convergence criteria
+  max_treedepth: 12              # Maximum tree depth
+  rhat_threshold: 1.05           # Rhat convergence threshold
+  ess_threshold: 100             # Effective sample size threshold
+
+# Attention checks
+attention_checks:
+  enabled: true                   # Include attention check tasks
+  n_attention_checks: 2           # Number of attention check tasks
+  max_failures: 1                 # Maximum allowed attention check failures
+  
+# Data collection
+data_collection:
+  survey_format: "html"           # Survey format (html, shiny, etc.)
+  response_format: "json"         # Response data format
+  include_demographics: true      # Include demographic questions
+  allow_partial_completion: false # Require complete responses
+  
+# Analysis parameters
+analysis:
+  # Segmentation
+  max_segments: 4                 # Maximum number of latent segments
+  segment_selection_criterion: "BIC" # Model selection criterion
+  
+  # Market simulation
+  n_simulation_draws: 1000       # Number of draws for market simulation
+  confidence_level: 0.95         # Confidence level for credible intervals
+  
+  # Validation
+  min_hit_rate: 0.3               # Minimum acceptable hit rate
+  baseline_hit_rate: 0.5         # Random baseline hit rate (for 2 alternatives)
+
+# Output settings
+outputs:
+  # Figures
+  figure_format: "png"           # Figure file format
+  figure_dpi: 300                # Figure resolution
+  figure_width: 8                # Default figure width (inches)
+  figure_height: 6               # Default figure height (inches)
+  
+  # Reports
+  report_format: "html"          # Report output format
+  include_appendix: true         # Include technical appendix
+  
+  # Tables
+  table_format: "csv"           # Table file format
+  decimal_places: 3             # Decimal places for numeric values
+
+# File paths (relative to project root)
+paths:
+  survey_data: "survey/data/"     # Survey response data
+  design_data: "design/"         # Design matrices and choice sets
+  analysis_data: "analysis/"     # Analysis datasets
+  outputs: "outputs/"            # Output files
+  figures: "outputs/figures/"   # Figure outputs
+  tables: "outputs/tables/"     # Table outputs
+  reports: "outputs/reports/"    # Report outputs
+
+# Logging and debugging
+debug:
+  verbose: true                   # Verbose output
+  save_intermediate_results: true # Save intermediate analysis results
+  create_diagnostic_plots: true  # Create MCMC diagnostic plots

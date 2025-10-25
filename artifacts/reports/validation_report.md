@@ -1,0 +1,10 @@
+# Option Validation Report
+
+## Summary
+
+- Total options validated: 16
+- Options with issues: 0
+
+## All Options Summary
+
+|Task  |Option | Salary_K| Training_K|Manager |Flexibility | Total| Net_Loss|Total_Valid |Loss_Valid | |:-----|:------|--------:|----------:|:-------|:-----------|-----:|--------:|:-----------|:----------| |task1 |A      |    45.00|        1.0|average |onsite      | 59000|     5000|TRUE        |TRUE       | |task1 |B      |    37.00|        4.5|good    |hybrid      | 59000|     5000|TRUE        |TRUE       | |task2 |A      |    43.50|        2.5|average |onsite      | 59000|     5000|TRUE        |TRUE       | |task2 |B      |    39.75|        2.5|average |remote      | 59000|     5000|TRUE        |TRUE       | |task3 |A      |    38.50|        4.5|good    |onsite      | 59000|     5000|TRUE        |TRUE       | |task3 |B      |    38.25|        4.0|average |remote      | 59000|     5000|TRUE        |TRUE       | |task4 |A      |    38.00|        3.5|good    |hybrid      | 59000|     5000|TRUE        |TRUE       | |task4 |B      |    38.75|        3.5|average |remote      | 59000|     5000|TRUE        |TRUE       | |task5 |A      |    42.00|        2.5|average |hybrid      | 59000|     5000|TRUE        |TRUE       | |task5 |B      |    39.50|        3.5|good    |onsite      | 59000|     5000|TRUE        |TRUE       | |task6 |A      |    38.25|        4.0|average |remote      | 59000|     5000|TRUE        |TRUE       | |task6 |B      |    39.00|        2.5|good    |hybrid      | 59000|     5000|TRUE        |TRUE       | |task7 |A      |    36.25|        3.0|good    |remote      | 59000|     5000|TRUE        |TRUE       | |task7 |B      |    44.50|        1.5|average |onsite      | 59000|     5000|TRUE        |TRUE       | |task8 |A      |    36.50|        5.0|good    |hybrid      | 59000|     5000|TRUE        |TRUE       | |task8 |B      |    43.00|        3.0|average |onsite      | 59000|     5000|TRUE        |TRUE       |

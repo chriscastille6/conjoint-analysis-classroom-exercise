@@ -1,0 +1,137 @@
+# Open Science Agents Configuration
+# Conjoint Analysis Classroom Exercise - Full Open Science Implementation
+
+project_id: "conjoint_total_rewards_2025"
+title: "Total Rewards Optimization: A Conjoint Analysis Classroom Exercise"
+description: "Open educational resource using conjoint analysis to teach graduate students about total rewards optimization, employee preferences, and labor economics applications. Features interactive survey tool and real-time analytics dashboard."
+lead_contact: "christopher.castille@nicholls.edu"
+
+# File paths (relative to this config file's directory)
+paths:
+  data_raw: "/Users/ccastille/Documents/GitHub/Website/cnjoint analysis/data"
+  data_clean: "/Users/ccastille/Documents/GitHub/Website/cnjoint analysis/data/clean"
+  manuscript_dir: "/Users/ccastille/Documents/GitHub/Website/cnjoint analysis"
+  materials_dir: "/Users/ccastille/Documents/GitHub/Website/cnjoint analysis/Conjoint_Analysis_Classroom_Exercise_Bundle"
+  output_dir: "/Users/ccastille/Documents/GitHub/Website/cnjoint analysis/artifacts/reports"
+
+# Registry and repository links
+registries:
+  osf_project: "j9ghr"  # Will be created by orchestrator
+  prereg_template: "osf"
+  target_journal: "N/A - Open Educational Resource"
+  top_level: 3  # Maximum openness for educational materials
+
+repositories:
+  github_repo: "ccastillec/website"
+  project_board_id: ""
+  
+# Privacy and compliance
+privacy:
+  pii_policy: "redacted"  # Aggregate data only, no individual student identifiers
+  irb_protocol_id: "pending"  # From IRB_Application_Updated_Text_Version.md
+  data_retention_years: 7
+
+# LLM Configuration
+llm:
+  provider: "anthropic"
+  model: "claude-3-5-sonnet-20241022"
+  temperature: 0.7
+  max_cost_per_run: 5.00
+  enable_caching: true
+
+# Agent Configuration
+agents:
+  orchestrator:
+    enabled: true
+    auto_sync_github: true
+    notification_email: ""
+    
+  citation:
+    enabled: true
+    auto_create_issues: true
+    citation_style: "apa"
+    
+  data_analysis:
+    enabled: true
+    auto_upload_osf: true  # Upload aggregated data and analysis scripts
+    freeze_versions: true
+    validate_preregistration: false
+    
+  materials:
+    enabled: true
+    auto_generate: false  # Materials already exist
+    version_materials: true
+    
+  prereg:
+    enabled: false  # Educational resource, not hypothesis-testing research
+    auto_submit: false
+    track_deviations: false
+    
+  qa:
+    enabled: true
+    enforce_top_compliance: true  # Enforce maximum openness
+    check_ai_acknowledgment: true
+    journal_specific_checks: false
+    
+  contributor:
+    enabled: true
+    use_credit_taxonomy: true
+    track_engagement: true
+    auto_update_authorship: false
+
+# Workflow settings
+workflow:
+  use_targets: false  # Using standalone analysis.R
+  parallel_execution: false
+  log_level: "INFO"
+  artifact_retention_days: 365
+
+# Open Science Goals for This Project
+open_science_goals:
+  - "Create OSF repository with all materials"
+  - "Link GitHub repository for version control"
+  - "Upload survey instrument (student_survey.html)"
+  - "Upload analysis code (analysis.R, instructor dashboards)"
+  - "Upload IRB materials (with redactions if needed)"
+  - "Document teaching notes and implementation guide"
+  - "Create DOIs for citation"
+  - "Share on OSF as open educational resource"
+  - "License appropriately (CC-BY or similar)"
+  - "Add README with setup instructions"
+
+# Project-specific metadata
+project_metadata:
+  project_type: "Open Educational Resource"
+  course: "Labor Economics (Graduate)"
+  instructor: "Dr. Martin Meder"
+  institution: "Nicholls State University"
+  semester: "Fall 2025"
+  co_teaching: "Management (Dr. Christopher Castille) + Economics (Dr. Martin Meder)"
+  software_stack:
+    - "R (analysis and dashboards)"
+    - "Shiny (interactive dashboards)"
+    - "HTML/CSS/JavaScript (student survey)"
+  key_files:
+    survey: "student_survey.html"
+    analysis: "analysis.R"
+    dashboards:
+      - "instructor_dashboard.R"
+      - "simple_instructor_dashboard.R"
+      - "basic_instructor_dashboard.R"
+    irb: "IRB_Application_Updated_Text_Version.md"
+    teaching_notes: "Teaching_Notes_Conjoint_Analysis_Exercise.md"
+    
+# Sharing and licensing
+sharing:
+  license: "CC-BY-4.0"  # Creative Commons Attribution
+  visibility: "public"
+  allow_derivatives: true
+  commercial_use: true
+  attribution_required: true
+  
+# Related work
+related_work:
+  inspiration: "Slade et al. (2002) - Microsoft people investment optimization"
+  academic_references:
+    - "Mas & Pallais (2017, 2019) - Valuing alternative work arrangements"
+    - "Maestas et al. (2018) - Value of working conditions"

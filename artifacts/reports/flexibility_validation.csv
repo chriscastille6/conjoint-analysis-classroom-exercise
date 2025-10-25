@@ -1,0 +1,17 @@
+Task,Option,Component,Baseline,Option_Value,Delta,Pct_Change,flex_type,Expected_Value,Value_Match
+task1,A,flexibility,1500,0,-1500,-100,onsite,0,TRUE
+task1,B,flexibility,1500,1500,0,0,hybrid,1500,TRUE
+task2,A,flexibility,1500,0,-1500,-100,onsite,0,TRUE
+task2,B,flexibility,1500,3750,2250,150,remote,3750,TRUE
+task3,A,flexibility,1500,0,-1500,-100,unknown,NA,NA
+task3,B,flexibility,1500,3750,2250,150,unknown,NA,NA
+task4,A,flexibility,1500,1500,0,0,unknown,NA,NA
+task4,B,flexibility,1500,3750,2250,150,unknown,NA,NA
+task5,A,flexibility,1500,1500,0,0,unknown,NA,NA
+task5,B,flexibility,1500,0,-1500,-100,unknown,NA,NA
+task6,A,flexibility,1500,3750,2250,150,unknown,NA,NA
+task6,B,flexibility,1500,1500,0,0,unknown,NA,NA
+task7,A,flexibility,1500,3750,2250,150,unknown,NA,NA
+task7,B,flexibility,1500,0,-1500,-100,unknown,NA,NA
+task8,A,flexibility,1500,1500,0,0,unknown,NA,NA
+task8,B,flexibility,1500,0,-1500,-100,unknown,NA,NA

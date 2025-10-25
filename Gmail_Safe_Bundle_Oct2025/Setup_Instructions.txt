@@ -1,0 +1,282 @@
+CONJOINT ANALYSIS CLASSROOM EXERCISE - SETUP INSTRUCTIONS
+==========================================================
+
+Version: October 2025 (Final Verified)
+For: Dr. Martin Meder's Labor Economics Course
+Institution: Nicholls State University
+
+==========================================================
+QUICK START (30 SECONDS)
+==========================================================
+
+1. Open HTML_Apps/student_survey.html in any web browser
+2. Share with students (file, link, or LMS)
+3. Open HTML_Apps/instructor_dashboard.html for results
+
+That's it! No installation needed.
+
+==========================================================
+DETAILED SETUP OPTIONS
+==========================================================
+
+OPTION 1: LOCAL FILE ACCESS (EASIEST)
+--------------------------------------
+Best for: Small classes, testing, offline use
+
+1. Unzip this bundle to your computer
+2. Navigate to: Gmail_Safe_Bundle_Oct2025/HTML_Apps/
+3. Double-click: student_survey.html
+4. File opens in your default browser
+5. Share the file with students via email or LMS
+
+Pros: No setup, works offline, completely portable
+Cons: Each student needs their own copy
+
+OPTION 2: LOCAL WEB SERVER (RECOMMENDED FOR CLASS)
+---------------------------------------------------
+Best for: Classroom use, real-time exercise
+
+PYTHON METHOD (Mac/Linux/Windows):
+1. Open Terminal/Command Prompt
+2. Navigate to bundle:
+   cd /path/to/Gmail_Safe_Bundle_Oct2025/HTML_Apps
+3. Start Python server:
+   python -m http.server 8000
+4. Share with students:
+   http://localhost:8000/student_survey.html
+   (Or use your computer's IP address)
+
+NODE.JS METHOD (if installed):
+1. cd Gmail_Safe_Bundle_Oct2025/HTML_Apps
+2. npx http-server -p 8000
+3. Share: http://localhost:8000/student_survey.html
+
+PHP METHOD (if installed):
+1. cd Gmail_Safe_Bundle_Oct2025/HTML_Apps
+2. php -S localhost:8000
+3. Share: http://localhost:8000/student_survey.html
+
+Pros: All students access same instance, easy to manage
+Cons: Requires basic terminal use, students need network access
+
+OPTION 3: LMS UPLOAD (BEST FOR FORMAL COURSES)
+-----------------------------------------------
+Best for: Official course deployment, record keeping
+
+CANVAS:
+1. Go to your course → Files
+2. Click "Upload"
+3. Select: HTML_Apps/student_survey.html
+4. After upload, click file → "Copy Link"
+5. Share link with students in Announcement or Assignment
+6. Optionally create assignment for tracking participation
+
+BLACKBOARD:
+1. Go to course → Content
+2. Build Content → File
+3. Browse → Select student_survey.html
+4. Set availability: Make Available
+5. Submit
+6. Students click file name to launch
+
+MOODLE:
+1. Turn editing on
+2. Add an activity or resource → File
+3. Upload student_survey.html
+4. Display: In pop-up window (recommended)
+5. Save and display
+6. Students click to open
+
+Pros: Integrated with course, professional, tracked
+Cons: Requires LMS access, may have file size limits
+
+OPTION 4: CLOUD HOSTING (MOST FLEXIBLE)
+-----------------------------------------
+Best for: Remote classes, flexible access
+
+GOOGLE DRIVE:
+1. Upload student_survey.html to Google Drive
+2. Right-click → Get link → Anyone with link can view
+3. Share link with students
+4. Students download and open locally
+
+DROPBOX:
+1. Upload to Dropbox
+2. Create shareable link
+3. Share with students
+
+WEB HOSTING:
+1. Upload HTML_Apps folder to any web host
+2. Share the URL
+3. Most professional option
+
+Pros: Accessible anywhere, shareable link
+Cons: Requires cloud storage or hosting account
+
+==========================================================
+CLASSROOM EXECUTION FLOW
+==========================================================
+
+BEFORE CLASS (5 minutes):
+1. Test both HTML files open correctly
+2. Verify charts display (needs internet for Chart.js)
+3. Choose deployment method (local file vs server vs LMS)
+4. Prepare backup plan (email files if needed)
+
+PHASE 1: INTRODUCTION (5 minutes):
+1. Explain exercise purpose
+2. Review baseline package ($64K original, $59K reduced)
+3. Emphasize anonymity and voluntary participation
+4. Share access method (file/link/LMS)
+
+PHASE 2: INDIVIDUAL CHOICES (15 minutes):
+1. Students open student_survey.html
+2. Read instructions and baseline
+3. Complete 8 choice tasks
+4. Answer retention probability questions
+5. Reach wait page
+
+PHASE 3: GROUP WORK (10 minutes):
+1. Instructor opens instructor_dashboard.html
+2. Click "Enable Group Work Phase"
+3. Break class into groups of 3-5 students
+4. Groups discuss and design one package within $59K budget
+5. Instructor records each group's package
+
+PHASE 4: FINAL ROUND (5 minutes):
+1. Instructor clicks "Start Final Choice Round"
+2. Students see all packages (baseline, preferred, groups)
+3. Students make final choice
+4. Students complete 9 assessment questions
+5. Students submit
+
+PHASE 5: RESULTS & DISCUSSION (as needed):
+1. Instructor shows dashboard results
+2. Discuss preference patterns
+3. Explain turnover cost calculations
+4. Connect to labor economics theory
+5. Highlight stated vs revealed preferences
+
+==========================================================
+FINDING YOUR IP ADDRESS (for local server)
+==========================================================
+
+MAC/LINUX:
+Open Terminal and type:
+  ifconfig | grep "inet "
+Look for: inet 192.168.x.x
+
+WINDOWS:
+Open Command Prompt and type:
+  ipconfig
+Look for: IPv4 Address: 192.168.x.x
+
+Share with students as:
+  http://192.168.x.x:8000/student_survey.html
+
+==========================================================
+TROUBLESHOOTING
+==========================================================
+
+ISSUE: Charts not displaying
+FIX:
+- Check internet connection (Chart.js uses CDN)
+- Refresh page (Ctrl+F5 or Cmd+Shift+R)
+- Try different browser
+- Check JavaScript is enabled (default on)
+
+ISSUE: Students can't connect to local server
+FIX:
+- Verify server is running (terminal shows messages)
+- Check firewall settings (allow port 8000)
+- Ensure students on same network
+- Use IP address instead of localhost
+- Fallback: Email file directly to students
+
+ISSUE: File won't open / shows code instead
+FIX:
+- Right-click → Open with → Web browser
+- Don't open in text editor
+- Try different browser (Chrome, Firefox, Safari)
+
+ISSUE: Need to stop local server
+FIX:
+- Go to terminal where server is running
+- Press Ctrl+C (or Cmd+C on Mac)
+
+ISSUE: LMS blocking HTML file
+FIX:
+- Rename to .txt, students rename back to .html
+- Upload to Google Drive, share link instead
+- Contact LMS administrator for help
+
+==========================================================
+TECHNICAL REQUIREMENTS
+==========================================================
+
+MINIMUM:
+- Any modern web browser (Chrome, Firefox, Safari, Edge)
+- JavaScript enabled (default on all browsers)
+- 1024x768 screen resolution
+
+RECOMMENDED:
+- Desktop or laptop computer
+- Stable internet connection (for Chart.js CDN)
+- 1920x1080 screen resolution
+
+MOBILE:
+- Tablets and phones supported (responsive design)
+- May be cramped on small screens
+- Best on 7" tablet or larger
+
+==========================================================
+DATA & PRIVACY
+==========================================================
+
+- Completely anonymous (no names, emails, IDs collected)
+- Data stored locally in browser only
+- Not sent to any server
+- Instructor sees aggregate results only
+- Complies with IRB requirements
+- Safe for classroom use
+
+==========================================================
+SUPPORT CONTACTS
+==========================================================
+
+Dr. Christopher Castille (Exercise Developer)
+Email: christopher.castille@nicholls.edu
+Phone: 985-449-7015
+
+Dr. Martin Meder (Course Instructor)
+Email: martin.meder@nicholls.edu
+Phone: 985-448-4237
+
+==========================================================
+ADDITIONAL RESOURCES
+==========================================================
+
+- README_Bundle.md: Complete documentation
+- QUICK_START.md: Fastest deployment method
+- Teaching_Notes_Conjoint_Analysis_Exercise.md: Detailed teaching guide
+- IRB_Materials/: Complete IRB application materials
+
+==========================================================
+VERSION INFORMATION
+==========================================================
+
+Bundle Version: October 2025 (Final Verified)
+Student App: student_survey.html (October 2025)
+Instructor App: instructor_dashboard.html (October 2025)
+
+Verification Status:
+✅ All options verified at $59K (8 tasks × 2 options = 16 total)
+✅ Student app terminology consistent
+✅ Instructor dashboard aligned with student app
+✅ IRB documents synchronized
+✅ Gmail-safe (no executables)
+
+==========================================================
+
+Ready to start? Open HTML_Apps/student_survey.html now!
+

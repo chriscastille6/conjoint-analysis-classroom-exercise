@@ -1,0 +1,5 @@
+Task,Option,Component,Expected_Delta,Rationale,Delta,Actual_Delta,Delta_Match,Discrepancy
+task2,A,managerial_training,-2000,Managerial training cut not communicated narratively,-2000,-2000,TRUE,0
+task2,B,flexibility,2250,Remote (5 days @ $750) vs baseline hybrid (2 days @ $750) = $3750 - $1500,2250,2250,TRUE,0
+task3,B,training,1500,Standard development should be +$1.5K not +$0.7K,NA,NA,NA,NA
+task1,B,flexibility,0,Hybrid baseline vs Hybrid option = no change,0,0,TRUE,0
